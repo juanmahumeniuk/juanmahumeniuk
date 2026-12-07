@@ -67,7 +67,7 @@ Linux avanzado · AWS · Python/Node · ML en edge
 
 | Repo | Lenguaje | Último push |
 | ---- | -------- | ----------- |
-| [vigia_api](https://github.com/juanmahumeniuk/vigia_api) | `TypeScript` | 2026-11-30 |
+| [vigia_api](https://github.com/juanmahumeniuk/vigia_api) | `TypeScript` | 2026-12-01 |
 | [VigiaApp-wiki](https://github.com/juanmahumeniuk/VigiaApp-wiki) | `—` | 2026-11-17 |
 | [repaso-java](https://github.com/juanmahumeniuk/repaso-java) | `Java` | 2026-11-09 |
 | [contador_truco](https://github.com/juanmahumeniuk/contador_truco) | `Dart` | 2026-10-11 |
